@@ -1,0 +1,9 @@
+RewriteEngine On
+
+# Prevent access to sensitive files
+RewriteRule ^(config|vendor)/ - [F,L]
+
+# Handle PHP files
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule . index.php [L]

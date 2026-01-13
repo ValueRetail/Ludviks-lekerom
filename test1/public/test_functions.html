@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Function Test</title>
+</head>
+<body>
+    <input type="text" id="student_number" value="123">
+    <input type="text" id="student_name" value="Test">
+    <input type="text" id="company_representative" value="John Doe">
+
+    <button onclick="testEdit()">Test Edit Info</button>
+    <button onclick="testSignature()">Test Signature</button>
+
+    <script>
+    function testEdit() {
+        console.log('Testing editInternshipInfo...');
+        try {
+            const studentNumber = document.getElementById('student_number').value;
+            const studentName = document.getElementById('student_name').value;
+            const companyRep = document.getElementById('company_representative').value;
+
+            console.log('Student Number:', studentNumber);
+            console.log('Student Name:', studentName);
+            console.log('Company Rep:', companyRep);
+
+            alert('Edit function can access fields: ' + studentNumber + ', ' + studentName + ', ' + companyRep);
+        } catch (error) {
+            console.error('Error in testEdit:', error);
+            alert('Error: ' + error.message);
+        }
+    }
+
+    function testSignature() {
+        console.log('Testing signature functions...');
+        alert('Signature test - functions should be available');
+    }
+    </script>
+</body>
+</html>

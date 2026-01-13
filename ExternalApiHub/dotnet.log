@@ -1,0 +1,5 @@
+Building...
+/home/ludvik/dev/ExternalApiHub/Models/CompanyModels.cs(112,6): error CS0246: The type or namespace name 'JsonPropertyNameAttribute' could not be found (are you missing a using directive or an assembly reference?) [/home/ludvik/dev/ExternalApiHub/ExternalApiHub.csproj]
+/home/ludvik/dev/ExternalApiHub/Models/CompanyModels.cs(112,6): error CS0246: The type or namespace name 'JsonPropertyName' could not be found (are you missing a using directive or an assembly reference?) [/home/ludvik/dev/ExternalApiHub/ExternalApiHub.csproj]
+
+The build failed. Fix the build errors and run again.

@@ -1,0 +1,13 @@
+{
+    "name": "internship/hours-tracker",
+    "description": "Simple PHP application for tracking internship hours with Excel export",
+    "require": {
+        "php": ">=7.4",
+        "phpoffice/phpspreadsheet": "^1.28"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    }
+}
