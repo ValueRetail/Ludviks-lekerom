@@ -29,17 +29,17 @@ else
     exit 1
 fi
 
-# Start McpBridge
-echo "Starting McpBridge..."
-cd /home/ludvik/dev/McpBridge
+# Start ExternalApiMcpHttp
+echo "Starting ExternalApiMcpHttp..."
+cd /home/ludvik/dev/ExternalApiMcpHttp
 dotnet run &
-BRIDGE_PID=$!
+HTTP_PID=$!
 sleep 3
 
-if check_service 5004 "McpBridge"; then
-    echo "McpBridge started successfully"
+if check_service 5005 "ExternalApiMcpHttp"; then
+    echo "ExternalApiMcpHttp started successfully"
 else
-    echo "McpBridge failed to start"
+    echo "ExternalApiMcpHttp failed to start"
     exit 1
 fi
 
@@ -55,14 +55,14 @@ if check_service 3000 "Next.js"; then
     echo ""
     echo "All services running:"
     echo "- ExternalApiHub: http://localhost:5105"
-    echo "- McpBridge: http://localhost:5004"
+    echo "- ExternalApiMcpHttp: http://localhost:5005"
     echo "- Next.js Chat: http://localhost:3000/chat"
     echo ""
     echo "Press Ctrl+C to stop all services"
-    trap "echo 'Stopping services...'; kill $EXTERNAL_PID $BRIDGE_PID $NEXT_PID 2>/dev/null; exit" INT
+    trap "echo 'Stopping services...'; kill $EXTERNAL_PID $HTTP_PID $NEXT_PID 2>/dev/null; exit" INT
     wait
 else
     echo "Next.js failed to start"
-    kill $EXTERNAL_PID $BRIDGE_PID 2>/dev/null
+    kill $EXTERNAL_PID $HTTP_PID 2>/dev/null
     exit 1
 fi
