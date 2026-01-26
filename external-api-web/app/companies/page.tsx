@@ -18,7 +18,17 @@ export default function Companies() {
 
   const fetchCompanies = async (q: string): Promise<CompanySearchResult> => {
     if (!q) return { companies: [], total: 0, page: 1, pageSize: 10 };
-    return apiClient.get(`/company/search?name=${encodeURIComponent(q)}&page=1&size=10`);
+
+    // Check if query is an organization number (9 digits)
+    const isOrgNumber = /^\d{9}$/.test(q.trim());
+
+    if (isOrgNumber) {
+      // For org number searches, use the search endpoint (API handles org numbers internally)
+      return apiClient.get(`/company/search?name=${encodeURIComponent(q.trim())}&page=1&size=10`);
+    } else {
+      // For company name searches
+      return apiClient.get(`/company/search?name=${encodeURIComponent(q)}&page=1&size=10`);
+    }
   };
 
   const { data, error, isLoading } = useQuery({

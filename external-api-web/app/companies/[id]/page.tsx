@@ -6,7 +6,7 @@ import { apiClient } from '../../../lib/api-client';
 import { Company } from '../../../types';
 
 interface PageProps {
-  params: { id: string };
+  params: Promise<{ id: string }>;
 }
 
 export default function CompanyDetails({ params }: PageProps) {

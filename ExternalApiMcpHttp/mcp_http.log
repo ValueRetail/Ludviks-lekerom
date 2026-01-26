@@ -1,0 +1,272 @@
+Building...
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://localhost:5002
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Development
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: /home/ludvik/dev/ExternalApiMcpHttp
+warn: Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware[3]
+      Failed to determine the https port for redirect.
+Tool call: search_star_wars
+info: System.Net.Http.HttpClient.ApiClientService.LogicalHandler[100]
+      Start processing HTTP request GET https://swapi.info/api/people/?search=Chewbacca
+info: System.Net.Http.HttpClient.ApiClientService.ClientHandler[100]
+      Sending HTTP request GET https://swapi.info/api/people/?search=Chewbacca
+info: System.Net.Http.HttpClient.ApiClientService.ClientHandler[101]
+      Received HTTP response headers after 361.9447ms - 200
+info: System.Net.Http.HttpClient.ApiClientService.LogicalHandler[101]
+      End processing HTTP request after 377.4183ms - 200
+Tool call: search_star_wars
+info: System.Net.Http.HttpClient.ApiClientService.LogicalHandler[100]
+      Start processing HTTP request GET https://swapi.info/api/people/?search=Chewbacca
+info: System.Net.Http.HttpClient.ApiClientService.ClientHandler[100]
+      Sending HTTP request GET https://swapi.info/api/people/?search=Chewbacca
+info: System.Net.Http.HttpClient.ApiClientService.ClientHandler[101]
+      Received HTTP response headers after 52.1502ms - 200
+info: System.Net.Http.HttpClient.ApiClientService.LogicalHandler[101]
+      End processing HTTP request after 52.3459ms - 200
+Tool call: search_star_wars
+info: System.Net.Http.HttpClient.ApiClientService.LogicalHandler[100]
+      Start processing HTTP request GET https://swapi.info/api/people/?search=R2-D2
+info: System.Net.Http.HttpClient.ApiClientService.ClientHandler[100]
+      Sending HTTP request GET https://swapi.info/api/people/?search=R2-D2
+info: System.Net.Http.HttpClient.ApiClientService.ClientHandler[101]
+      Received HTTP response headers after 89.8349ms - 200
+info: System.Net.Http.HttpClient.ApiClientService.LogicalHandler[101]
+      End processing HTTP request after 90.3238ms - 200
+Tool call: search_star_wars
+info: System.Net.Http.HttpClient.ApiClientService.LogicalHandler[100]
+      Start processing HTTP request GET https://swapi.info/api/people/?search=R2-D2
+info: System.Net.Http.HttpClient.ApiClientService.ClientHandler[100]
+      Sending HTTP request GET https://swapi.info/api/people/?search=R2-D2
+info: System.Net.Http.HttpClient.ApiClientService.ClientHandler[101]
+      Received HTTP response headers after 325.8577ms - 200
+info: System.Net.Http.HttpClient.ApiClientService.LogicalHandler[101]
+      End processing HTTP request after 326.5607ms - 200
+Tool call: search_star_wars
+info: System.Net.Http.HttpClient.ApiClientService.LogicalHandler[100]
+      Start processing HTTP request GET https://swapi.info/api/people/?search=C-3PO
+info: System.Net.Http.HttpClient.ApiClientService.ClientHandler[100]
+      Sending HTTP request GET https://swapi.info/api/people/?search=C-3PO
+info: System.Net.Http.HttpClient.ApiClientService.ClientHandler[101]
+      Received HTTP response headers after 92.1474ms - 200
+info: System.Net.Http.HttpClient.ApiClientService.LogicalHandler[101]
+      End processing HTTP request after 92.4254ms - 200
+Tool call: search_companies
+info: System.Net.Http.HttpClient.ApiClientService.LogicalHandler[100]
+      Start processing HTTP request GET https://data.brreg.no/enhetsregisteret/api/enheter?navn=Decosystems&size=5
+info: System.Net.Http.HttpClient.ApiClientService.ClientHandler[100]
+      Sending HTTP request GET https://data.brreg.no/enhetsregisteret/api/enheter?navn=Decosystems&size=5
+info: System.Net.Http.HttpClient.ApiClientService.ClientHandler[101]
+      Received HTTP response headers after 356.4794ms - 200
+info: System.Net.Http.HttpClient.ApiClientService.LogicalHandler[101]
+      End processing HTTP request after 356.9979ms - 200
+Tool call: search_companies
+info: System.Net.Http.HttpClient.ApiClientService.LogicalHandler[100]
+      Start processing HTTP request GET https://data.brreg.no/enhetsregisteret/api/enheter?navn=Elkj%C3%B8p%20T%C3%B8nsberg&size=5
+info: System.Net.Http.HttpClient.ApiClientService.ClientHandler[100]
+      Sending HTTP request GET https://data.brreg.no/enhetsregisteret/api/enheter?navn=Elkj%C3%B8p%20T%C3%B8nsberg&size=5
+info: System.Net.Http.HttpClient.ApiClientService.ClientHandler[101]
+      Received HTTP response headers after 38.231ms - 200
+info: System.Net.Http.HttpClient.ApiClientService.LogicalHandler[101]
+      End processing HTTP request after 38.6941ms - 200
+Tool call: get_company_info
+info: System.Net.Http.HttpClient.ApiClientService.LogicalHandler[100]
+      Start processing HTTP request GET https://data.brreg.no/enhetsregisteret/api/enheter/Elkj%C3%B8p%20Norge
+info: System.Net.Http.HttpClient.ApiClientService.ClientHandler[100]
+      Sending HTTP request GET https://data.brreg.no/enhetsregisteret/api/enheter/Elkj%C3%B8p%20Norge
+info: System.Net.Http.HttpClient.ApiClientService.ClientHandler[101]
+      Received HTTP response headers after 29.2811ms - 400
+info: System.Net.Http.HttpClient.ApiClientService.LogicalHandler[101]
+      End processing HTTP request after 29.67ms - 400
+Company info API error: Response status code does not indicate success: 400.
+Tool call: get_forecast
+info: System.Net.Http.HttpClient.ApiClientService.LogicalHandler[100]
+      Start processing HTTP request GET https://nominatim.openstreetmap.org/search?q=Oslo&format=json&limit=1
+info: System.Net.Http.HttpClient.ApiClientService.ClientHandler[100]
+      Sending HTTP request GET https://nominatim.openstreetmap.org/search?q=Oslo&format=json&limit=1
+info: System.Net.Http.HttpClient.ApiClientService.ClientHandler[101]
+      Received HTTP response headers after 409.8991ms - 200
+info: System.Net.Http.HttpClient.ApiClientService.LogicalHandler[101]
+      End processing HTTP request after 410.0622ms - 200
+info: System.Net.Http.HttpClient.ApiClientService.LogicalHandler[100]
+      Start processing HTTP request GET https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=59.9133301&lon=10.7389701
+info: System.Net.Http.HttpClient.ApiClientService.ClientHandler[100]
+      Sending HTTP request GET https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=59.9133301&lon=10.7389701
+info: System.Net.Http.HttpClient.ApiClientService.ClientHandler[101]
+      Received HTTP response headers after 43.1292ms - 200
+info: System.Net.Http.HttpClient.ApiClientService.LogicalHandler[101]
+      End processing HTTP request after 43.273ms - 200
+Tool call: get_forecast
+info: System.Net.Http.HttpClient.ApiClientService.LogicalHandler[100]
+      Start processing HTTP request GET https://nominatim.openstreetmap.org/search?q=T%C3%B8nsberg&format=json&limit=1
+info: System.Net.Http.HttpClient.ApiClientService.ClientHandler[100]
+      Sending HTTP request GET https://nominatim.openstreetmap.org/search?q=T%C3%B8nsberg&format=json&limit=1
+info: System.Net.Http.HttpClient.ApiClientService.ClientHandler[101]
+      Received HTTP response headers after 68.7662ms - 200
+info: System.Net.Http.HttpClient.ApiClientService.LogicalHandler[101]
+      End processing HTTP request after 68.8803ms - 200
+info: System.Net.Http.HttpClient.ApiClientService.LogicalHandler[100]
+      Start processing HTTP request GET https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=59.3549795&lon=10.2820491
+info: System.Net.Http.HttpClient.ApiClientService.ClientHandler[100]
+      Sending HTTP request GET https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=59.3549795&lon=10.2820491
+info: System.Net.Http.HttpClient.ApiClientService.ClientHandler[101]
+      Received HTTP response headers after 77.0899ms - 200
+info: System.Net.Http.HttpClient.ApiClientService.LogicalHandler[101]
+      End processing HTTP request after 77.2008ms - 200
+Tool call: search_star_wars
+info: System.Net.Http.HttpClient.ApiClientService.LogicalHandler[100]
+      Start processing HTTP request GET https://swapi.info/api/people/?search=give%20me%20info%20on%20Luke%20Skywalker
+info: System.Net.Http.HttpClient.ApiClientService.ClientHandler[100]
+      Sending HTTP request GET https://swapi.info/api/people/?search=give%20me%20info%20on%20Luke%20Skywalker
+info: System.Net.Http.HttpClient.ApiClientService.ClientHandler[101]
+      Received HTTP response headers after 149.7195ms - 200
+info: System.Net.Http.HttpClient.ApiClientService.LogicalHandler[101]
+      End processing HTTP request after 149.8695ms - 200
+Tool call: search_star_wars
+info: System.Net.Http.HttpClient.ApiClientService.LogicalHandler[100]
+      Start processing HTTP request GET https://swapi.info/api/people/?search=Luke%20Skywalker
+info: System.Net.Http.HttpClient.ApiClientService.ClientHandler[100]
+      Sending HTTP request GET https://swapi.info/api/people/?search=Luke%20Skywalker
+info: System.Net.Http.HttpClient.ApiClientService.ClientHandler[101]
+      Received HTTP response headers after 49.2354ms - 200
+info: System.Net.Http.HttpClient.ApiClientService.LogicalHandler[101]
+      End processing HTTP request after 49.4653ms - 200
+Tool call: get_forecast
+info: System.Net.Http.HttpClient.ApiClientService.LogicalHandler[100]
+      Start processing HTTP request GET https://nominatim.openstreetmap.org/search?q=Oslo&format=json&limit=1
+info: System.Net.Http.HttpClient.ApiClientService.ClientHandler[100]
+      Sending HTTP request GET https://nominatim.openstreetmap.org/search?q=Oslo&format=json&limit=1
+info: System.Net.Http.HttpClient.ApiClientService.ClientHandler[101]
+      Received HTTP response headers after 1201.6351ms - 200
+info: System.Net.Http.HttpClient.ApiClientService.LogicalHandler[101]
+      End processing HTTP request after 1202.3187ms - 200
+info: System.Net.Http.HttpClient.ApiClientService.LogicalHandler[100]
+      Start processing HTTP request GET https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=59.9133301&lon=10.7389701
+info: System.Net.Http.HttpClient.ApiClientService.ClientHandler[100]
+      Sending HTTP request GET https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=59.9133301&lon=10.7389701
+info: System.Net.Http.HttpClient.ApiClientService.ClientHandler[101]
+      Received HTTP response headers after 48.2295ms - 200
+info: System.Net.Http.HttpClient.ApiClientService.LogicalHandler[101]
+      End processing HTTP request after 48.5311ms - 200
+Tool call: get_forecast
+info: System.Net.Http.HttpClient.ApiClientService.LogicalHandler[100]
+      Start processing HTTP request GET https://nominatim.openstreetmap.org/search?q=Berlin&format=json&limit=1
+info: System.Net.Http.HttpClient.ApiClientService.ClientHandler[100]
+      Sending HTTP request GET https://nominatim.openstreetmap.org/search?q=Berlin&format=json&limit=1
+info: System.Net.Http.HttpClient.ApiClientService.ClientHandler[101]
+      Received HTTP response headers after 669.418ms - 200
+info: System.Net.Http.HttpClient.ApiClientService.LogicalHandler[101]
+      End processing HTTP request after 670.3533ms - 200
+info: System.Net.Http.HttpClient.ApiClientService.LogicalHandler[100]
+      Start processing HTTP request GET https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=52.5173885&lon=13.3951309
+info: System.Net.Http.HttpClient.ApiClientService.ClientHandler[100]
+      Sending HTTP request GET https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=52.5173885&lon=13.3951309
+info: System.Net.Http.HttpClient.ApiClientService.ClientHandler[101]
+      Received HTTP response headers after 98.7213ms - 200
+info: System.Net.Http.HttpClient.ApiClientService.LogicalHandler[101]
+      End processing HTTP request after 99.0283ms - 200
+Tool call: get_forecast
+info: System.Net.Http.HttpClient.ApiClientService.LogicalHandler[100]
+      Start processing HTTP request GET https://nominatim.openstreetmap.org/search?q=Amsterdam&format=json&limit=1
+info: System.Net.Http.HttpClient.ApiClientService.ClientHandler[100]
+      Sending HTTP request GET https://nominatim.openstreetmap.org/search?q=Amsterdam&format=json&limit=1
+info: System.Net.Http.HttpClient.ApiClientService.ClientHandler[101]
+      Received HTTP response headers after 5955.1239ms - 200
+info: System.Net.Http.HttpClient.ApiClientService.LogicalHandler[101]
+      End processing HTTP request after 5955.6719ms - 200
+info: System.Net.Http.HttpClient.ApiClientService.LogicalHandler[100]
+      Start processing HTTP request GET https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=52.3730796&lon=4.8924534
+info: System.Net.Http.HttpClient.ApiClientService.ClientHandler[100]
+      Sending HTTP request GET https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=52.3730796&lon=4.8924534
+info: System.Net.Http.HttpClient.ApiClientService.ClientHandler[101]
+      Received HTTP response headers after 270.3884ms - 200
+info: System.Net.Http.HttpClient.ApiClientService.LogicalHandler[101]
+      End processing HTTP request after 270.6665ms - 200
+Tool call: get_forecast
+info: System.Net.Http.HttpClient.ApiClientService.LogicalHandler[100]
+      Start processing HTTP request GET https://nominatim.openstreetmap.org/search?q=Amsterdam&format=json&limit=1
+info: System.Net.Http.HttpClient.ApiClientService.ClientHandler[100]
+      Sending HTTP request GET https://nominatim.openstreetmap.org/search?q=Amsterdam&format=json&limit=1
+info: System.Net.Http.HttpClient.ApiClientService.ClientHandler[101]
+      Received HTTP response headers after 1857.9923ms - 200
+info: System.Net.Http.HttpClient.ApiClientService.LogicalHandler[101]
+      End processing HTTP request after 1858.1339ms - 200
+info: System.Net.Http.HttpClient.ApiClientService.LogicalHandler[100]
+      Start processing HTTP request GET https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=52.3730796&lon=4.8924534
+info: System.Net.Http.HttpClient.ApiClientService.ClientHandler[100]
+      Sending HTTP request GET https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=52.3730796&lon=4.8924534
+info: System.Net.Http.HttpClient.ApiClientService.ClientHandler[101]
+      Received HTTP response headers after 51.4185ms - 200
+info: System.Net.Http.HttpClient.ApiClientService.LogicalHandler[101]
+      End processing HTTP request after 51.519ms - 200
+Tool call: get_forecast
+info: System.Net.Http.HttpClient.ApiClientService.LogicalHandler[100]
+      Start processing HTTP request GET https://nominatim.openstreetmap.org/search?q=the&format=json&limit=1
+info: System.Net.Http.HttpClient.ApiClientService.ClientHandler[100]
+      Sending HTTP request GET https://nominatim.openstreetmap.org/search?q=the&format=json&limit=1
+info: System.Net.Http.HttpClient.ApiClientService.ClientHandler[101]
+      Received HTTP response headers after 4251.2671ms - 200
+info: System.Net.Http.HttpClient.ApiClientService.LogicalHandler[101]
+      End processing HTTP request after 4251.4453ms - 200
+info: System.Net.Http.HttpClient.ApiClientService.LogicalHandler[100]
+      Start processing HTTP request GET https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=52.4577754&lon=-1.8692099
+info: System.Net.Http.HttpClient.ApiClientService.ClientHandler[100]
+      Sending HTTP request GET https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=52.4577754&lon=-1.8692099
+info: System.Net.Http.HttpClient.ApiClientService.ClientHandler[101]
+      Received HTTP response headers after 96.4081ms - 200
+info: System.Net.Http.HttpClient.ApiClientService.LogicalHandler[101]
+      End processing HTTP request after 96.7138ms - 200
+Tool call: get_forecast
+info: System.Net.Http.HttpClient.ApiClientService.LogicalHandler[100]
+      Start processing HTTP request GET https://nominatim.openstreetmap.org/search?q=Stavanger&format=json&limit=1
+info: System.Net.Http.HttpClient.ApiClientService.ClientHandler[100]
+      Sending HTTP request GET https://nominatim.openstreetmap.org/search?q=Stavanger&format=json&limit=1
+info: System.Net.Http.HttpClient.ApiClientService.ClientHandler[101]
+      Received HTTP response headers after 648.1382ms - 200
+info: System.Net.Http.HttpClient.ApiClientService.LogicalHandler[101]
+      End processing HTTP request after 648.336ms - 200
+info: System.Net.Http.HttpClient.ApiClientService.LogicalHandler[100]
+      Start processing HTTP request GET https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=58.9699675&lon=5.7318101
+info: System.Net.Http.HttpClient.ApiClientService.ClientHandler[100]
+      Sending HTTP request GET https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=58.9699675&lon=5.7318101
+info: System.Net.Http.HttpClient.ApiClientService.ClientHandler[101]
+      Received HTTP response headers after 114.0716ms - 200
+info: System.Net.Http.HttpClient.ApiClientService.LogicalHandler[101]
+      End processing HTTP request after 114.377ms - 200
+Tool call: get_forecast
+info: System.Net.Http.HttpClient.ApiClientService.LogicalHandler[100]
+      Start processing HTTP request GET https://nominatim.openstreetmap.org/search?q=Oslo&format=json&limit=1
+info: System.Net.Http.HttpClient.ApiClientService.ClientHandler[100]
+      Sending HTTP request GET https://nominatim.openstreetmap.org/search?q=Oslo&format=json&limit=1
+info: System.Net.Http.HttpClient.ApiClientService.ClientHandler[101]
+      Received HTTP response headers after 474.7892ms - 200
+info: System.Net.Http.HttpClient.ApiClientService.LogicalHandler[101]
+      End processing HTTP request after 474.9211ms - 200
+info: System.Net.Http.HttpClient.ApiClientService.LogicalHandler[100]
+      Start processing HTTP request GET https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=59.9133301&lon=10.7389701
+info: System.Net.Http.HttpClient.ApiClientService.ClientHandler[100]
+      Sending HTTP request GET https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=59.9133301&lon=10.7389701
+info: System.Net.Http.HttpClient.ApiClientService.ClientHandler[101]
+      Received HTTP response headers after 95.0129ms - 200
+info: System.Net.Http.HttpClient.ApiClientService.LogicalHandler[101]
+      End processing HTTP request after 95.2393ms - 200
+Tool call: get_forecast
+info: System.Net.Http.HttpClient.ApiClientService.LogicalHandler[100]
+      Start processing HTTP request GET https://nominatim.openstreetmap.org/search?q=Stavanger&format=json&limit=1
+info: System.Net.Http.HttpClient.ApiClientService.ClientHandler[100]
+      Sending HTTP request GET https://nominatim.openstreetmap.org/search?q=Stavanger&format=json&limit=1
+info: System.Net.Http.HttpClient.ApiClientService.ClientHandler[101]
+      Received HTTP response headers after 401.9731ms - 200
+info: System.Net.Http.HttpClient.ApiClientService.LogicalHandler[101]
+      End processing HTTP request after 402.1095ms - 200
+info: System.Net.Http.HttpClient.ApiClientService.LogicalHandler[100]
+      Start processing HTTP request GET https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=58.9699675&lon=5.7318101
+info: System.Net.Http.HttpClient.ApiClientService.ClientHandler[100]
+      Sending HTTP request GET https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=58.9699675&lon=5.7318101
+info: System.Net.Http.HttpClient.ApiClientService.ClientHandler[101]
+      Received HTTP response headers after 51.0129ms - 200
+info: System.Net.Http.HttpClient.ApiClientService.LogicalHandler[101]
+      End processing HTTP request after 51.2034ms - 200

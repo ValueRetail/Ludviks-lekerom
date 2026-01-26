@@ -4,7 +4,7 @@ import { useState, useEffect } from 'react';
 import { useQuery } from '@tanstack/react-query';
 import Link from 'next/link';
 import { apiClient } from '../../lib/api-client';
-import { StarWarsSearchResult } from '../../types';
+import { StarWarsSearchResult, StarWarsEntity } from '../../types';
 
 export default function StarWars() {
   const [query, setQuery] = useState('');

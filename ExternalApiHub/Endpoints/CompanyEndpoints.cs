@@ -35,12 +35,15 @@ public class CompanyEndpoints : IEndpointDefinition
         IBrregService brregService,
         ILogger<CompanyEndpoints> logger)
     {
+        // Check if name is an organization number (9 digits)
+        var isOrgNumber = name.Length == 9 && long.TryParse(name, out _);
+
         if (string.IsNullOrWhiteSpace(name))
         {
-            return Results.BadRequest("Company name is required");
+            return Results.BadRequest("Company name or organization number is required");
         }
 
-        if (name.Length < 3)
+        if (!isOrgNumber && name.Length < 3)
         {
             return Results.BadRequest("Company name must be at least 3 characters long");
         }
@@ -62,12 +65,43 @@ public class CompanyEndpoints : IEndpointDefinition
 
         try
         {
-            var searchResult = await brregService.SearchCompaniesAsync(name, pageNumber, pageSize);
-            logger.LogInformation("Search result: _embedded.Enheter count = {Count}", searchResult._embedded?.Enheter?.Count ?? 0);
-            logger.LogInformation("Page: {Page}", searchResult.Page);
-            var companies = searchResult._embedded?.Enheter?.Where(c => c.Organisasjonsnummer != null).Select(c => new FrontendCompany
+            if (isOrgNumber)
             {
-                id = c.Organisasjonsnummer,
+                // Get single company by org number
+                var company = await brregService.GetCompanyDetailsAsync(name);
+                if (company == null)
+                {
+                    return Results.NotFound($"Company with organization number {name} not found");
+                }
+
+                var companies = new List<FrontendCompany>
+                {
+                    new FrontendCompany
+                    {
+                        id = company.Organisasjonsnummer,
+                        name = company.Navn,
+                        organizationNumber = company.Organisasjonsnummer,
+                        address = company.Postadresse != null ? $"{string.Join(", ", company.Postadresse.Adresse ?? new List<string>())} {company.Postadresse?.Postnummer} {company.Postadresse?.Poststed}" : null
+                    }
+                };
+
+                return Results.Ok(new
+                {
+                    companies = companies,
+                    totalCount = 1,
+                    page = 0,
+                    pageSize = 1
+                });
+            }
+            else
+            {
+                // Search by name
+                var searchResult = await brregService.SearchCompaniesAsync(name, pageNumber, pageSize);
+                logger.LogInformation("Search result: _embedded.Enheter count = {Count}", searchResult._embedded?.Enheter?.Count ?? 0);
+                logger.LogInformation("Page: {Page}", searchResult.Page);
+                var companies = searchResult._embedded?.Enheter?.Where(c => c.Organisasjonsnummer != null).Select(c => new FrontendCompany
+                {
+                    id = c.Organisasjonsnummer,
                 name = c.Navn,
                 organizationNumber = c.Organisasjonsnummer,
                 address = c.Postadresse != null ? $"{string.Join(", ", c.Postadresse.Adresse ?? new List<string>())} {c.Postadresse?.Postnummer} {c.Postadresse?.Poststed}" : null
@@ -80,10 +114,11 @@ public class CompanyEndpoints : IEndpointDefinition
                 Page = searchResult.Page?.Number ?? 0,
                 PageSize = searchResult.Page?.Size ?? 0
             };
-            logger.LogInformation("Response: Companies count = {Count}, Total = {Total}", response.Companies?.Count ?? 0, response.Total);
-            return Results.Ok(response);
-        }
-        catch (HttpRequestException ex)
+             logger.LogInformation("Response: Companies count = {Count}, Total = {Total}", response.Companies?.Count ?? 0, response.Total);
+             return Results.Ok(response);
+             }
+         }
+         catch (HttpRequestException ex)
         {
             logger.LogError(ex, "Failed to search companies for name '{Name}'", name);
             return Results.Problem(

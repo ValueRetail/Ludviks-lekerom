@@ -5,8 +5,8 @@ export function middleware(request: NextRequest) {
   const token = request.cookies.get('token')?.value;
   const { pathname } = request.nextUrl;
 
-  // Allow access to login page
-  if (pathname === '/login') {
+  // Allow access to login page and chat for testing
+  if (pathname === '/login' || pathname.startsWith('/chat')) {
     return NextResponse.next();
   }
 

@@ -53,7 +53,7 @@ export interface StarWarsEntity {
   id: string;
   name?: string;
   title?: string;
-  type?: string;
+  type: string;
   details?: string;
   url?: string;
 }

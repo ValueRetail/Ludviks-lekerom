@@ -848,3 +848,4 @@
 /home/ludvik/dev/ExternalApiHub/obj/Debug/net8.0/ExternalApiHub.pdb
 /home/ludvik/dev/ExternalApiHub/obj/Debug/net8.0/ExternalApiHub.genruntimeconfig.cache
 /home/ludvik/dev/ExternalApiHub/obj/Debug/net8.0/ref/ExternalApiHub.dll
+/home/ludvik/dev/ExternalApiHub/obj/Debug/net8.0/ExternalApiHub.sourcelink.json

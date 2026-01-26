@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "AlGAAXipnE6xddAgzxGsSDhW6Sv1HuVK+JRXKaWvNWk=",
+  "Source": "ExternalApiMcpHttp",
+  "BasePath": "_content/ExternalApiMcpHttp",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

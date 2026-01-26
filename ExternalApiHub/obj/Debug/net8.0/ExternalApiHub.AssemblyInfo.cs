@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ExternalApiHub")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+97e44b03b924cd36e5b509255997012a956d86b7")]
 [assembly: System.Reflection.AssemblyProductAttribute("ExternalApiHub")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ExternalApiHub")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

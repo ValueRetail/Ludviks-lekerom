@@ -34,6 +34,9 @@ export default function NavBar() {
           <Link href="/starwars" className="text-white hover:underline">
             Star Wars
           </Link>
+          <Link href="/chat" className="text-white hover:underline">
+            Chat
+          </Link>
           {isLoggedIn ? (
             <button onClick={handleLogout} className="text-white hover:underline">
               Logout
